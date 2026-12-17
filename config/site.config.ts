@@ -76,9 +76,9 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   name: 'Muhammad Raza Master',
   logoText: 'Raza',
-  role: 'Senior iOS & Full-Stack Engineer',
+  role: 'Senior Software Engineer & Founder',
   tagline:
-    'I build high-performance iOS applications and AI-driven full-stack products. 13+ years of engineering experience, Toptal verified, and based in Berlin.',
+    'I build mobile, web and AI products from the first idea to production. I lead the mobile app at MyPostcard.com (3M+ iOS and 1M+ Android downloads) and run Razade Technologies. Based in Berlin, ready to start now.',
   location: 'Berlin, Germany',
   email: 'mrazam110@gmail.com',
   phone: '',
@@ -91,13 +91,14 @@ export const siteConfig: SiteConfig = {
   accentRGBDark: '59 130 246', // #3B82F6
 
   heroRotatingWords: [
-    'iOS Developer',
-    'Full-Stack Developer',
-    'Swift & SwiftUI',
-    'AI-Assisted Development',
+    'Mobile Apps',
+    'Full-Stack Products',
+    'AI-Powered Software',
+    'Founding Engineer',
   ],
 
   socials: [
+    { label: 'Razade Technologies', href: 'https://razadetechnologies.com', icon: 'globe' },
     { label: 'GitHub', href: 'https://github.com/mrazam110', icon: 'github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/mrazam110', icon: 'linkedin' },
     { label: 'Medium', href: 'https://medium.com/@mrazam110', icon: 'medium' },
